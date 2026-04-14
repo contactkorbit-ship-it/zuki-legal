@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Zuki</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #F5ECD7;
+      color: #1A1208;
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 16px;
+      padding: 48px 40px;
+      box-shadow: 0 2px 24px rgba(26,18,8,0.08);
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+    .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: #E8621A;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+    .logo-name {
+      font-size: 22px;
+      font-weight: 700;
+      color: #1A1208;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1A1208;
+      margin-bottom: 8px;
+    }
+    .updated {
+      font-size: 13px;
+      color: #9B8B7E;
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      color: #1A1208;
+      margin-top: 36px;
+      margin-bottom: 10px;
+    }
+    h3 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #3D2E1A;
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+    p {
+      font-size: 15px;
+      color: #3D2E1A;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    li {
+      font-size: 15px;
+      color: #3D2E1A;
+      margin-bottom: 6px;
+    }
+    a {
+      color: #E8621A;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .divider {
+      height: 1px;
+      background: #F5ECD7;
+      margin: 32px 0;
+    }
+    .contact-box {
+      background: #FDF6EF;
+      border: 1px solid #F0D9C8;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 32px;
+    }
+    .contact-box p { margin-bottom: 4px; }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 13px;
+      color: #9B8B7E;
+    }
+    footer a { color: #E8621A; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <div class="logo-icon">🦊</div>
+      <div class="logo-name">Zuki</div>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: April 14, 2026</p>
+
+    <h2>1. Introduction</h2>
+    <p>Zuki ("we", "our", "us") is operated by Khalilou Koïta. This Privacy Policy explains how we collect, use, and protect your personal information when you use the Zuki mobile application ("App").</p>
+
+    <div class="divider"></div>
+
+    <h2>2. Information We Collect</h2>
+
+    <h3>2.1 Information you provide</h3>
+    <ul>
+      <li>Name (first name only, entered during onboarding)</li>
+      <li>Email address (via Apple Sign In or Google Sign In)</li>
+    </ul>
+
+    <h3>2.2 Information collected automatically</h3>
+    <ul>
+      <li>Knowledge domains and interests selected during onboarding</li>
+      <li>Quiz performance and scores per domain</li>
+      <li>Content viewed in the Feed (last 40 cards)</li>
+      <li>URLs submitted to the Learned feature</li>
+      <li>App usage patterns via PostHog analytics</li>
+      <li>Subscription status via RevenueCat</li>
+    </ul>
+
+    <h3>2.3 Information we do NOT collect</h3>
+    <ul>
+      <li>Full name or surname</li>
+      <li>Phone number</li>
+      <li>Location data</li>
+      <li>Camera or microphone access</li>
+      <li>Contacts</li>
+      <li>Payment information (handled entirely by Apple)</li>
+    </ul>
+
+    <div class="divider"></div>
+
+    <h2>3. How We Use Your Information</h2>
+    <p>We use your information to:</p>
+    <ul>
+      <li>Personalize your knowledge feed and quiz difficulty</li>
+      <li>Generate AI-powered content tailored to your interests</li>
+      <li>Track your learning progress and streaks</li>
+      <li>Process your subscription via Apple In-App Purchase</li>
+      <li>Improve app performance and fix bugs</li>
+      <li>Send optional learning reminders (only if you grant permission)</li>
+    </ul>
+
+    <div class="divider"></div>
+
+    <h2>4. AI-Generated Content</h2>
+    <p>Zuki uses Google Gemini 3 Flash to generate personalized knowledge cards and quiz questions. Content from URLs you submit (YouTube videos, articles, Wikipedia pages) is sent to Google's Gemini API for analysis. We do not store the full content of submitted URLs — only the extracted facts and quiz questions generated from them.</p>
+
+    <div class="divider"></div>
+
+    <h2>5. Data Storage and Security</h2>
+    <p>Your data is stored in:</p>
+    <ul>
+      <li><strong>Firebase Firestore (Google Cloud)</strong> — profile, scores, learning history</li>
+      <li><strong>Firebase Authentication (Google Cloud)</strong> — identity</li>
+      <li><strong>SharedPreferences</strong> — local device storage for cache</li>
+    </ul>
+    <p>All data is transmitted over HTTPS. Firebase enforces strict security rules ensuring each user can only access their own data.</p>
+
+    <div class="divider"></div>
+
+    <h2>6. Third-Party Services</h2>
+    <p>We use the following third-party services:</p>
+    <ul>
+      <li><strong>Firebase (Google)</strong> — authentication, database, cloud functions<br>
+        <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+      <li><strong>Google Gemini API</strong> — AI content generation<br>
+        <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+      <li><strong>RevenueCat</strong> — subscription management<br>
+        <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></li>
+      <li><strong>PostHog</strong> — anonymous usage analytics<br>
+        <a href="https://posthog.com/privacy">posthog.com/privacy</a></li>
+    </ul>
+    <p>We do not sell your personal data to any third party.</p>
+
+    <div class="divider"></div>
+
+    <h2>7. Data Retention</h2>
+    <p>We retain your data for as long as your account is active. You may request deletion of your account and all associated data by contacting us at <a href="mailto:contact.korbit@gmail.com">contact.korbit@gmail.com</a>. Account deletion is processed within 30 days.</p>
+
+    <div class="divider"></div>
+
+    <h2>8. Children's Privacy</h2>
+    <p>Zuki is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, please contact us.</p>
+
+    <div class="divider"></div>
+
+    <h2>9. Your Rights</h2>
+    <p>Depending on your location, you may have the right to:</p>
+    <ul>
+      <li>Access the personal data we hold about you</li>
+      <li>Request correction of inaccurate data</li>
+      <li>Request deletion of your data</li>
+      <li>Withdraw consent at any time</li>
+    </ul>
+    <p>To exercise these rights, contact us at: <a href="mailto:contact.korbit@gmail.com">contact.korbit@gmail.com</a></p>
+
+    <div class="divider"></div>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the "Last updated" date at the top of this page.</p>
+
+    <div class="divider"></div>
+
+    <h2>11. Contact</h2>
+    <div class="contact-box">
+      <p><strong>Khalilou Koïta</strong></p>
+      <p><a href="mailto:contact.korbit@gmail.com">contact.korbit@gmail.com</a></p>
+    </div>
+
+    <footer>
+      <p>© 2026 Zuki · <a href="terms-of-use.html">Terms of Use</a></p>
+    </footer>
+  </div>
+</body>
+</html>
